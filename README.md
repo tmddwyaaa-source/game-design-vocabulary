@@ -2,9 +2,26 @@
 
 一个在制作游戏时学习设计术语的 Codex 技能。用当前原型里的一个问题，串起观察、术语、开发提示词、对照试玩和复述。术语地图包含 16 类、48 个条目，每类都有可带进试玩的观察问题。
 
-## 安装
+## 安装到另一台电脑
 
-把仓库中的 SKILL.md 和 references 文件夹一起放进 Codex 的个人技能目录下的 game-design-vocabulary 文件夹。默认位置为 ~/.codex/skills/game-design-vocabulary，若设置了 CODEX_HOME 则使用其 skills 子目录。
+在那台电脑的 Codex 里发送这句话即可交给它安装：
+
+> 请从 https://github.com/tmddwyaaa-source/game-design-vocabulary 安装这个技能到我的个人 Codex 技能目录。
+
+也可以用 Git 安装。Windows PowerShell：
+
+~~~powershell
+$codexDir = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME '.codex' }
+git clone https://github.com/tmddwyaaa-source/game-design-vocabulary.git (Join-Path $codexDir 'skills/game-design-vocabulary')
+~~~
+
+macOS 或 Linux：
+
+~~~sh
+git clone https://github.com/tmddwyaaa-source/game-design-vocabulary.git "${CODEX_HOME:-$HOME/.codex}/skills/game-design-vocabulary"
+~~~
+
+还可以在 GitHub 选择 **Code → Download ZIP**，把解压出的目录改名为 game-design-vocabulary，再放进个人 Codex 技能目录。保留目录中的 SKILL.md 和 references 文件夹。
 
 ## 开始练习
 
