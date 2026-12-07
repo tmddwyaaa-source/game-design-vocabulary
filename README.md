@@ -1,6 +1,6 @@
 # 游戏设计术语实练
 
-一个在制作游戏时学习设计术语的 Codex 技能。用当前原型里的一个问题，串起观察、术语、开发提示词、对照试玩和复述。术语地图包含 16 类、48 个条目，每类都有可带进试玩的观察问题。
+一个在制作游戏时学习设计术语的 Codex 技能。用当前原型里的一个问题，串起观察、术语、开发提示词、对照试玩和复述。术语地图包含 16 类、48 个条目，每类都有可带进试玩的观察问题。另有一课练习像素视差、2D 镜头跟随和战斗可读性。
 
 ## 安装到另一台电脑
 
@@ -27,4 +27,4 @@ git clone https://github.com/tmddwyaaa-source/game-design-vocabulary.git "${CODE
 
 > $game-design-vocabulary 用我正在做的原型带我练一轮。挑一个能复现的体验问题，讲清两个相关术语，给我一条开发提示词和一个两分钟的对照练习。
 
-[技能入口](SKILL.md) · [术语地图](references/vocabulary.md)
+[技能入口](SKILL.md) · [术语地图](references/vocabulary.md) · [2D 镜头与像素画面](references/2d-camera-and-pixel-art.md)
