@@ -1,5 +1,10 @@
 # 更新记录
 
+## [v1.2.0](https://github.com/tmddwyaaa-source/game-design-vocabulary/compare/v1.1.0...v1.2.0) · 2026-12-13
+
+- 增加轻量、专项、综合三种深度。专项与综合任务完整读取相关专题，截断时分段补齐。
+- 增加制作与质量审查流程，将采用的术语对应到行为、正常与边界测试、实际证据及未验证项。综合任务复测跨系统影响。
+
 ## [v1.1.0](https://github.com/tmddwyaaa-source/game-design-vocabulary/compare/v1.0.0...v1.1.0) · 2026-12-12
 
 - [玩法与决策](references/play-and-decisions.md)新增战斗可读性与反制、遭遇节奏、构筑与资源经济、关卡引导与上手教学，并延伸到谜题、平衡与叙事。
