@@ -1,5 +1,11 @@
 # 更新记录
 
+## [v1.3.0](https://github.com/tmddwyaaa-source/game-design-vocabulary/compare/v1.2.0...v1.3.0) · 2026-12-15
+
+- 专项与综合任务先读基础地图，再通读全部设计专题，逐文件核对截断与缺页。纯学习继续按需读取。
+- 从核心循环检查 12 个设计维度，主动发现表外设计机会，按用户范围选择应用。
+- 交付前回看完整体验，检查遗漏、跨系统副作用和未验证假设。
+
 ## [v1.2.0](https://github.com/tmddwyaaa-source/game-design-vocabulary/compare/v1.1.0...v1.2.0) · 2026-12-13
 
 - 增加轻量、专项、综合三种深度。专项与综合任务完整读取相关专题，截断时分段补齐。
