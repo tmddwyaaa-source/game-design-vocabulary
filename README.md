@@ -4,7 +4,9 @@
 
 查词和学习按需阅读。制作、优化和评审先通读全部设计资料，从核心循环扫描 12 个维度，再按[制作与验收](references/production-review.md)选择改动、验证结果并反查遗漏。
 
-当前版本 v1.3.0 · [更新记录](CHANGELOG.md)
+[艺术指导与视觉判断](references/art-direction.md)帮助判断哪些细节值得保留。维护者发布前按[能力回归检查](tests/regression.md)对照旧版。
+
+当前版本 v1.4.0 · [更新记录](CHANGELOG.md)
 
 ## 安装到另一台电脑
 
