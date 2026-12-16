@@ -2,11 +2,11 @@
 
 一个在制作游戏时学习设计术语的 Codex 技能。用当前原型里的一个问题，串起观察、术语、开发提示词、对照试玩和复述。术语地图包含 16 类、48 个条目，每类都有可带进试玩的观察问题。另有[玩法与决策](references/play-and-decisions.md)和[感知与系统](references/perception-and-systems.md)共 15 个场景，支持跨类型选词。原有三课练习像素视差与 2D 镜头、镜头特效与速度感，以及游戏 UI 的交互与状态。每次使用默认留一道题，按已掌握的概念提高难度。
 
-查词和学习按需阅读。制作、优化和评审先通读全部设计资料，从核心循环扫描 12 个维度，再按[制作与验收](references/production-review.md)选择改动、验证结果并反查遗漏。
+查词和学习按需阅读。制作、优化和评审完整阅读[核心设计知识](references/vocabulary.md)第 2 节与[制作验收及全局关联目录](references/production-review.md)，再按影响补齐相关专题。全面品质审查通读全部设计资料。
 
 [艺术指导与视觉判断](references/art-direction.md)帮助判断哪些细节值得保留。维护者发布前按[能力回归检查](tests/regression.md)对照旧版。
 
-当前版本 v1.4.0 · [更新记录](CHANGELOG.md)
+当前版本 v1.5.0 · [更新记录](CHANGELOG.md)
 
 ## 安装到另一台电脑
 
