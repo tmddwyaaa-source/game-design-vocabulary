@@ -6,11 +6,13 @@
 
 [艺术指导与视觉判断](references/art-direction.md)帮助判断哪些细节值得保留。维护者发布前按[能力回归检查](tests/regression.md)对照旧版。
 
-当前版本 v1.6.0 · [更新记录](CHANGELOG.md)
+深入实练：[实时 HUD](references/hud-and-attention.md) · [世界与界面](references/world-and-interface.md) · [社交与回放](references/presence-and-replay.md) · [动作串联](references/camera-effects-and-speed.md)
+
+当前版本 v1.7.0 · [更新记录](CHANGELOG.md)
 
 ## 重量详细版专区
 
-[打开 guided 分支与安装说明](https://github.com/tmddwyaaa-source/game-design-vocabulary/tree/guided) · [独立更新记录](https://github.com/tmddwyaaa-source/game-design-vocabulary/blob/guided/CHANGELOG.md) · [下载 guided-v1.0.0](https://github.com/tmddwyaaa-source/game-design-vocabulary/archive/refs/tags/guided-v1.0.0.zip)
+[打开 guided 分支与安装说明](https://github.com/tmddwyaaa-source/game-design-vocabulary/tree/guided) · [独立更新记录](https://github.com/tmddwyaaa-source/game-design-vocabulary/blob/guided/CHANGELOG.md) · [下载 guided-v1.1.0](https://github.com/tmddwyaaa-source/game-design-vocabulary/archive/refs/tags/guided-v1.1.0.zip)
 
 需要详细引导时安装 guided 分支，使用 `$game-design-vocabulary-guided` 调用。重量版提供七步指导、实战案例和纠偏示范，可与轻量版并存。下方命令安装 main 轻量版。
 

@@ -1,5 +1,10 @@
 # 更新记录
 
+## [v1.7.0](https://github.com/tmddwyaaa-source/game-design-vocabulary/compare/v1.6.0...v1.7.0) · 2026-12-22
+
+- 从 Messenger 和极坠线的实玩、客户端证据提炼社交同步、实时仪表与世界交互三课，明确验证边界。
+- 补充动作串联四组对照、全局关联索引及回归场景。
+
 ## [v1.6.0](https://github.com/tmddwyaaa-source/game-design-vocabulary/compare/v1.5.0...v1.6.0) · 2026-12-22
 
 - 在镜头与速度感、游戏 UI、感知与系统三个原有专题中补充动作串联、预测式提示、空间映射、实时社交与影子回放的选择和验证。
