@@ -2,7 +2,7 @@
 name: game-design-vocabulary-guided
 description: 游戏设计专业术语详细版。仅在点名本技能或明确要求专业术语重量版、详细实练版时使用。逐步讲解术语、诊断原型、深化已定方向、编写开发提示词或实施并验收。
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # 游戏设计术语 · 详细实练
@@ -40,6 +40,9 @@ metadata:
 | 速度弱、切换像急刹、动作不连贯 | [镜头与速度感](references/camera-effects-and-speed.md) | 查速度方向、控制权、跟镜、风声和近景。 |
 | 看不清、误操作、焦点丢失、预警太晚 | [交互与状态](references/game-ui-interaction-and-states.md) | 玩家要知道什么？哪些信息应由玩家发现？ |
 | 画面廉价、风格割裂、没有情绪 | [艺术指导](references/art-direction.md) | 同时看静帧与运动，先找干扰源。 |
+| 多人相遇、同步、影子挑战 | [社交与回放](references/presence-and-replay.md) | 哪些状态需要双方确认？ |
+| 速度仪表、预警与临时提示 | [实时 HUD](references/hud-and-attention.md) | 看懂与来得及操作分开验。 |
+| 场景交接、预览与实战不同步 | [世界与界面](references/world-and-interface.md) | 焦点、显示和实际选择是否一致？ |
 | 渲染与技术表现 | [基础地图](references/vocabulary.md)对应完整章节 | 1–6 手感、动机、响应、界面、联机与性能；7–14 光照、材质、环境、镜头与几何；15–16 音频和验证。 |
 
 ## 2. 把感受变成一件能观察的事
