@@ -8,6 +8,12 @@
 
 当前版本 v1.6.0 · [更新记录](CHANGELOG.md)
 
+## 重量详细版专区
+
+[打开 guided 分支与安装说明](https://github.com/tmddwyaaa-source/game-design-vocabulary/tree/guided) · [独立更新记录](https://github.com/tmddwyaaa-source/game-design-vocabulary/blob/guided/CHANGELOG.md) · [下载 guided-v1.0.0](https://github.com/tmddwyaaa-source/game-design-vocabulary/archive/refs/tags/guided-v1.0.0.zip)
+
+需要详细引导时安装 guided 分支，使用 `$game-design-vocabulary-guided` 调用。重量版提供七步指导、实战案例和纠偏示范，可与轻量版并存。下方命令安装 main 轻量版。
+
 ## 安装到另一台电脑
 
 在那台电脑的 Codex 里发送这句话即可交给它安装：
