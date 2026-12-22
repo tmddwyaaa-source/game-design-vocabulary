@@ -33,3 +33,5 @@
 [极坠线的接入代码](https://fall-line-x34scp663a2r.meshy.art/landing-assets/3d-games/fall-line-x34scp663a2r/v1/Fall-Line-UI/host.js)把影子挑战连接到录像库。设计自己的 Ghost Replay（影子回放）时，先决定记录输入还是姿态。输入回放依赖模拟规则与初始条件可复现；姿态采样便于展示，但不会自动重现每次碰撞。固定时间步有助于复现，单凭固定步长无法保证确定性。
 
 用同一段记录检查起跑、跳转到中段、暂停恢复、不同帧率下冲线。碰到旧路线版本，明确提示兼容性。实时联机则用独立双端测试静止加入、挥手、远离、弱网、重连。分别写下本机体验、对方所见、共同结果。只有一台客户端时保留双端结论待验。
+
+**源码定位**：从 MicroRealmConnection 的 _requestRoom、_message、_retrieveChangedData、_relay 与 _sendRelayedData 追踪房间和状态；从 _emitNetworkEvent 到 onCharacterNetworkEvent 追踪表情。断线时区分首次连接失败与连接过后断开，该构建前者轮换候选服务，后者周期性检查状态变化再尝试重连。测弱网时让一个角色静止、另一个移动，避免只测移动就断言静止时也已恢复。
