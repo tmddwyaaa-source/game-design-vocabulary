@@ -6,7 +6,7 @@
 
 [艺术指导与视觉判断](references/art-direction.md)帮助判断哪些细节值得保留。维护者发布前按[能力回归检查](tests/regression.md)对照旧版。
 
-当前版本 v1.5.0 · [更新记录](CHANGELOG.md)
+当前版本 v1.6.0 · [更新记录](CHANGELOG.md)
 
 ## 安装到另一台电脑
 

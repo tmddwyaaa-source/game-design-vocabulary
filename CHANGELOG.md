@@ -1,5 +1,10 @@
 # 更新记录
 
+## [v1.6.0](https://github.com/tmddwyaaa-source/game-design-vocabulary/compare/v1.5.0...v1.6.0) · 2026-12-22
+
+- 在镜头与速度感、游戏 UI、感知与系统三个原有专题中补充动作串联、预测式提示、空间映射、实时社交与影子回放的选择和验证。
+- 更新全局关联目录与三项回归场景，沿用原有核心必读范围和教学流程。
+
 ## [v1.5.0](https://github.com/tmddwyaaa-source/game-design-vocabulary/compare/v1.4.0...v1.5.0) · 2026-12-16
 
 - 项目任务必读核心设计章节与制作验收全文，扫描全局关联目录后完整阅读相关专题。全面品质审查保留全读。
